@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Settings - QA Interview Report Agent</title>
+  <link rel="stylesheet" href="/static/style.css?v=2.9" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div>
+        <h1>Settings</h1>
+        <p>Gestisci i valori dei menu a tendina usati nella pagina principale.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="button-link secondary-link" href="/">Torna alla web app</a>
+        <span class="badge">V2.9 Settings JSON</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <h2>Configurazione dropdown</h2>
+        <p>Ogni riga diventa una voce del menu. I valori vengono salvati localmente in <code>config/settings.json</code>.</p>
+      </div>
+
+      <div class="settings-grid">
+        <label>
+          Ruolo valutato
+          <textarea id="roles" rows="12" placeholder="QA Analyst&#10;QA Engineer&#10;Senior QA Engineer"></textarea>
+        </label>
+
+        <label>
+          Seniority attesa
+          <textarea id="seniorityLevels" rows="12" placeholder="Junior&#10;Middle&#10;Senior"></textarea>
+        </label>
+
+        <label>
+          Focus principale
+          <textarea id="focusAreas" rows="12" placeholder="Lead&#10;Test Automation&#10;API"></textarea>
+        </label>
+      </div>
+
+      <div class="actions">
+        <button id="saveSettingsBtn">Salva settings</button>
+        <button id="reloadSettingsBtn" class="secondary">Ricarica</button>
+        <button id="resetSettingsBtn" class="secondary danger-soft">Ripristina default</button>
+      </div>
+      <p id="settingsStatus" class="status"></p>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <h2>Anteprima JSON</h2>
+        <p>Contenuto che verrà letto dalla pagina principale per popolare i dropdown.</p>
+      </div>
+      <pre id="settingsPreview" class="json-preview"></pre>
+    </section>
+  </main>
+
+  <script src="/static/settings.js?v=2.9"></script>
+</body>
+</html>

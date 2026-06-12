@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QA Interview Report Agent</title>
+  <link rel="stylesheet" href="/static/style.css?v=2.9" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div>
+        <h1>QA Interview Report Agent</h1>
+        <p>Carica un file Excel con domande, risposte e note, oppure incolla il testo del colloquio. Genera un report HR/QA copiabile.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="button-link secondary-link" href="/settings">Settings</a>
+        <span class="badge">V2.9 Settings</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <h2>Provider AI</h2>
+        <p>Scegli il motore di generazione. OpenAI usa API esterne, Ollama gira in locale, Mock non usa AI ed è utile per test/fallback.</p>
+      </div>
+      <div class="grid provider-grid">
+        <label>
+          Provider
+          <select id="aiProvider">
+            <option value="openai">OpenAI API</option>
+            <option value="ollama">Ollama locale</option>
+            <option value="mock">Mock / template gratuito</option>
+          </select>
+        </label>
+        <label class="provider-field provider-openai">
+          Modello OpenAI
+          <input id="openaiModel" type="text" placeholder="Esempio: gpt-4.1-mini" />
+        </label>
+        <label class="provider-field provider-ollama">
+          Modello Ollama
+          <input id="ollamaModel" type="text" placeholder="Esempio: llama3.2:3b" />
+        </label>
+        <label class="provider-field provider-ollama">
+          URL Ollama
+          <input id="ollamaUrl" type="text" placeholder="http://localhost:11434" />
+        </label>
+        <label class="provider-field provider-ollama">
+          Timeout Ollama, secondi
+          <input id="ollamaTimeout" type="number" min="60" step="30" placeholder="900" />
+        </label>
+        <label class="provider-field provider-ollama">
+          Max token output Ollama
+          <input id="ollamaNumPredict" type="number" min="512" step="256" placeholder="1600" />
+        </label>
+      </div>
+      <p id="providerHint" class="status"></p>
+      <div class="ollama-actions provider-ollama">
+        <button id="testOllamaBtn" type="button" class="secondary">Test Ollama</button>
+        <button id="warmupOllamaBtn" type="button" class="secondary">Warm-up Ollama</button>
+      </div>
+      <p id="ollamaStatus" class="status"></p>
+    </section>
+
+    <section class="card isolation-card">
+      <div class="section-title">
+        <h2>Analisi isolata</h2>
+        <p>Ogni report viene generato come analisi indipendente: usa solo il file/testo corrente e non deve fare riferimento a esecuzioni precedenti.</p>
+      </div>
+      <label class="checkbox-row">
+        <input id="isolatedAnalysis" type="checkbox" checked />
+        Forza analisi isolata: non usare report, candidati o dati precedenti
+      </label>
+    </section>
+
+    <section class="card grid two-cols">
+      <label>
+        Nome candidato
+        <input id="candidateName" type="text" placeholder="Esempio: Fabio Pizzini" />
+      </label>
+      <label>
+        Ruolo valutato
+        <select id="roleEvaluated">
+          <option value="">Seleziona ruolo</option>
+          <option>QA Analyst</option>
+          <option>QA Engineer</option>
+          <option>Senior QA Engineer</option>
+          <option>Test Lead</option>
+          <option>QA Lead</option>
+          <option>Test Manager</option>
+          <option>QA Manager</option>
+          <option>Senior Test Manager</option>
+          <option>Senior QA Manager</option>
+        </select>
+      </label>
+      <label>
+        Seniority attesa
+        <select id="seniorityExpected">
+          <option value="">Non specificata</option>
+          <option>Junior</option>
+          <option>Middle</option>
+          <option>Senior</option>
+          <option>Lead</option>
+          <option>Manager</option>
+        </select>
+      </label>
+      <label>
+        Focus principale
+        <select id="mainFocus">
+          <option value="">Non specificato</option>
+          <option>Lead</option>
+          <option>Test Automation</option>
+          <option>API</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <h2>1. Upload Excel</h2>
+        <p>Formati supportati: .xlsx e .xlsm. Il parser cerca colonne come Domanda, Risposta, Nota, Cosa valutare, Buona risposta, Score.</p>
+      </div>
+      <div class="upload-row">
+        <input id="excelFile" type="file" accept=".xlsx,.xlsm" />
+        <button id="parseBtn" class="secondary">Leggi Excel</button>
+      </div>
+      <p id="parseStatus" class="status"></p>
+      <details id="previewBox" class="preview" hidden>
+        <summary>Anteprima dati estratti</summary>
+        <pre id="previewJson"></pre>
+      </details>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <h2>2. Input manuale opzionale</h2>
+        <p>Usalo se non carichi Excel o se vuoi aggiungere note extra.</p>
+      </div>
+      <textarea id="rawText" rows="12" placeholder="Incolla qui domande / risposte / note del colloquio..."></textarea>
+    </section>
+
+    <section class="actions">
+      <button id="generateBtn">Genera Report</button>
+      <button id="copyBtn" class="secondary">Copia Report</button>
+      <button id="downloadBtn" class="secondary">Download TXT</button>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <h2>3. Report generato</h2>
+        <p>Output Markdown pronto da copiare. Durante la generazione vedrai qui il log di avanzamento.</p>
+      </div>
+      <p id="generateStatus" class="status"></p>
+      <textarea id="reportOutput" rows="28" placeholder="Il report comparirà qui..."></textarea>
+    </section>
+  </main>
+
+  <script src="/static/app.js?v=2.9"></script>
+</body>
+</html>
