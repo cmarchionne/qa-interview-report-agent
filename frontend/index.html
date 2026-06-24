@@ -22,13 +22,14 @@
     <section class="card">
       <div class="section-title">
         <h2>Provider AI</h2>
-        <p>Scegli il motore di generazione. OpenAI usa API esterne, Ollama gira in locale, Mock non usa AI ed è utile per test/fallback.</p>
+        <p>Scegli il motore di generazione. OpenAI e Gemini usano API esterne, Ollama gira in locale, Mock non usa AI ed è utile per test/fallback.</p>
       </div>
       <div class="grid provider-grid">
         <label>
           Provider
           <select id="aiProvider">
             <option value="openai">OpenAI API</option>
+            <option value="gemini">Google Gemini (free tier)</option>
             <option value="ollama">Ollama locale</option>
             <option value="mock">Mock / template gratuito</option>
           </select>
@@ -36,6 +37,10 @@
         <label class="provider-field provider-openai">
           Modello OpenAI
           <input id="openaiModel" type="text" placeholder="Esempio: gpt-4.1-mini" />
+        </label>
+        <label class="provider-field provider-gemini">
+          Modello Gemini
+          <input id="geminiModel" type="text" placeholder="Esempio: gemini-2.5-flash" />
         </label>
         <label class="provider-field provider-ollama">
           Modello Ollama

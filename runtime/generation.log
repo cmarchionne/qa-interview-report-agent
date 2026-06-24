@@ -1,127 +1,169 @@
-[2026-06-04 17:27:05] [66f668b4-bf60-432a-ae19-22a185583107] Job creato e messo in coda.
-[2026-06-04 17:27:05] [66f668b4-bf60-432a-ae19-22a185583107] Job avviato. Provider selezionato: ollama.
-[2026-06-04 17:27:05] [66f668b4-bf60-432a-ae19-22a185583107] Input ricevuto: 29 righe strutturate, 0 caratteri di testo manuale.
-[2026-06-04 17:27:05] [66f668b4-bf60-432a-ae19-22a185583107] Costruzione prompt in corso...
-[2026-06-04 17:27:05] [66f668b4-bf60-432a-ae19-22a185583107] Prompt pronto. Invio richiesta al provider ollama.
-[2026-06-04 17:27:05] [66f668b4-bf60-432a-ae19-22a185583107] Ollama in esecuzione con modello 'llama3.2:3b', timeout 900s, max output token 900, dettaglio report 'compact'.
-[2026-06-04 17:27:05] [66f668b4-bf60-432a-ae19-22a185583107] Nota: con modelli locali la fase più lenta può essere la lettura del prompt prima del primo token. Il criceto sta girando sulla ruota 🐹.
-[2026-06-04 17:27:05] [66f668b4-bf60-432a-ae19-22a185583107] Prompt Ollama preparato in modalità 'compact'. Lunghezza prompt: 10898 caratteri.
-[2026-06-04 17:27:06] [66f668b4-bf60-432a-ae19-22a185583107] Verifica Ollama completata lato provider. Invio prompt e attesa del primo token dal modello...
-[2026-06-04 17:27:21] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 14s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:27:36] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 30s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:27:51] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 45s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:28:06] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 60s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:28:21] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 75s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:28:36] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 90s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:28:51] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 105s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:29:06] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 120s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:29:21] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 135s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:29:36] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 150s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:29:51] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 165s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:30:06] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 180s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:30:21] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 195s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:30:36] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 210s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:30:51] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 225s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:31:06] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 240s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:31:21] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 255s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:31:36] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 270s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:31:51] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 285s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:32:06] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 300s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:32:21] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 315s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:32:36] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 330s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:32:51] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 345s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:33:06] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 360s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:33:21] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 375s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:33:36] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 390s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:33:51] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 405s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:34:06] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 420s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:34:22] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 435s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:34:37] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 451s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:34:52] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 466s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:35:07] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 481s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:35:22] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 496s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:35:37] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 511s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:35:52] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 526s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:36:08] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 542s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:36:23] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 557s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:36:39] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta ancora elaborando il prompt: attesa primo token da 572s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
-[2026-06-04 17:36:44] [66f668b4-bf60-432a-ae19-22a185583107] Ollama ha accettato la richiesta. Generazione streaming avviata...
-[2026-06-04 17:36:44] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2.
-[2026-06-04 17:36:50] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 43.
-[2026-06-04 17:36:55] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 58.
-[2026-06-04 17:37:01] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 73.
-[2026-06-04 17:37:07] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 92.
-[2026-06-04 17:37:13] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 104.
-[2026-06-04 17:37:18] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 117.
-[2026-06-04 17:37:26] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 128.
-[2026-06-04 17:37:32] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 134.
-[2026-06-04 17:37:37] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 147.
-[2026-06-04 17:37:42] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 165.
-[2026-06-04 17:37:48] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 198.
-[2026-06-04 17:37:53] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 225.
-[2026-06-04 17:37:58] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 288.
-[2026-06-04 17:38:03] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 346.
-[2026-06-04 17:38:08] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 407.
-[2026-06-04 17:38:13] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 469.
-[2026-06-04 17:38:18] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 512.
-[2026-06-04 17:38:23] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 563.
-[2026-06-04 17:38:29] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 603.
-[2026-06-04 17:38:34] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 650.
-[2026-06-04 17:38:39] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 684.
-[2026-06-04 17:38:45] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 708.
-[2026-06-04 17:38:50] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 712.
-[2026-06-04 17:38:55] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 734.
-[2026-06-04 17:39:00] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 760.
-[2026-06-04 17:39:06] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 793.
-[2026-06-04 17:39:11] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 842.
-[2026-06-04 17:39:16] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 879.
-[2026-06-04 17:39:21] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 956.
-[2026-06-04 17:39:27] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 979.
-[2026-06-04 17:39:32] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1017.
-[2026-06-04 17:39:37] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1069.
-[2026-06-04 17:39:42] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1096.
-[2026-06-04 17:39:47] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1122.
-[2026-06-04 17:39:53] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1190.
-[2026-06-04 17:39:58] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1254.
-[2026-06-04 17:40:04] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1303.
-[2026-06-04 17:40:09] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1334.
-[2026-06-04 17:40:14] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1392.
-[2026-06-04 17:40:19] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1447.
-[2026-06-04 17:40:24] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1481.
-[2026-06-04 17:40:29] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1525.
-[2026-06-04 17:40:35] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1549.
-[2026-06-04 17:40:41] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1563.
-[2026-06-04 17:40:46] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1625.
-[2026-06-04 17:40:51] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1680.
-[2026-06-04 17:40:56] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1749.
-[2026-06-04 17:41:01] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1791.
-[2026-06-04 17:41:06] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1882.
-[2026-06-04 17:41:12] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 1942.
-[2026-06-04 17:41:18] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2007.
-[2026-06-04 17:41:23] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2070.
-[2026-06-04 17:41:28] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2097.
-[2026-06-04 17:41:33] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2157.
-[2026-06-04 17:41:38] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2217.
-[2026-06-04 17:41:44] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2288.
-[2026-06-04 17:41:49] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2302.
-[2026-06-04 17:41:54] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2321.
-[2026-06-04 17:41:59] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2353.
-[2026-06-04 17:42:05] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2403.
-[2026-06-04 17:42:10] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2416.
-[2026-06-04 22:30:39] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2426.
-[2026-06-04 22:30:46] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2439.
-[2026-06-04 22:30:55] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2450.
-[2026-06-05 09:33:33] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2471.
-[2026-06-05 09:33:39] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2482.
-[2026-06-05 09:33:44] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2483.
-[2026-06-05 09:33:55] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2485.
-[2026-06-05 09:34:02] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2494.
-[2026-06-05 09:34:08] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2503.
-[2026-06-05 09:34:13] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2520.
-[2026-06-05 09:34:18] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2540.
-[2026-06-05 09:34:24] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2548.
-[2026-06-05 09:34:30] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2562.
-[2026-06-05 09:34:35] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2580.
-[2026-06-05 09:34:40] [66f668b4-bf60-432a-ae19-22a185583107] Ollama sta generando... caratteri ricevuti: 2598.
-[2026-06-05 09:34:43] [66f668b4-bf60-432a-ae19-22a185583107] Generazione Ollama completata. Token valutati: 748.
-[2026-06-05 09:34:43] [66f668b4-bf60-432a-ae19-22a185583107] Report completato correttamente. Lunghezza report: 2598 caratteri.
+[2026-06-15 15:44:00] [74516b7a-072b-47eb-b164-40d8b698b7d5] Job creato e messo in coda.
+[2026-06-15 15:44:00] [74516b7a-072b-47eb-b164-40d8b698b7d5] Job avviato. Provider selezionato: gemini.
+[2026-06-15 15:44:00] [74516b7a-072b-47eb-b164-40d8b698b7d5] Input ricevuto: 49 righe strutturate, 0 caratteri di testo manuale.
+[2026-06-15 15:44:00] [74516b7a-072b-47eb-b164-40d8b698b7d5] Costruzione prompt in corso...
+[2026-06-15 15:44:00] [74516b7a-072b-47eb-b164-40d8b698b7d5] Prompt pronto. Invio richiesta al provider gemini.
+[2026-06-15 15:44:00] [74516b7a-072b-47eb-b164-40d8b698b7d5] Errore durante la generazione: Unsupported AI provider: gemini. Allowed values: openai, ollama, mock.
+[2026-06-15 15:45:41] [012ee8aa-be80-4116-a57a-131f180c893d] Job creato e messo in coda.
+[2026-06-15 15:45:41] [012ee8aa-be80-4116-a57a-131f180c893d] Job avviato. Provider selezionato: gemini.
+[2026-06-15 15:45:41] [012ee8aa-be80-4116-a57a-131f180c893d] Input ricevuto: 49 righe strutturate, 0 caratteri di testo manuale.
+[2026-06-15 15:45:41] [012ee8aa-be80-4116-a57a-131f180c893d] Costruzione prompt in corso...
+[2026-06-15 15:45:41] [012ee8aa-be80-4116-a57a-131f180c893d] Prompt pronto. Invio richiesta al provider gemini.
+[2026-06-15 15:45:42] [012ee8aa-be80-4116-a57a-131f180c893d] Errore durante la generazione: Unsupported AI provider: gemini. Allowed values: openai, ollama, mock.
+[2026-06-15 16:57:05] [a7ded253-719c-4ad9-8ee5-33ea1cd0a409] Job creato e messo in coda.
+[2026-06-15 16:57:05] [a7ded253-719c-4ad9-8ee5-33ea1cd0a409] Job avviato. Provider selezionato: gemini.
+[2026-06-15 16:57:05] [a7ded253-719c-4ad9-8ee5-33ea1cd0a409] Input ricevuto: 49 righe strutturate, 0 caratteri di testo manuale.
+[2026-06-15 16:57:05] [a7ded253-719c-4ad9-8ee5-33ea1cd0a409] Costruzione prompt in corso...
+[2026-06-15 16:57:05] [a7ded253-719c-4ad9-8ee5-33ea1cd0a409] Prompt pronto. Invio richiesta al provider gemini.
+[2026-06-15 16:57:05] [a7ded253-719c-4ad9-8ee5-33ea1cd0a409] Errore durante la generazione: Unsupported AI provider: gemini. Allowed values: openai, ollama, mock.
+[2026-06-15 17:02:12] [750f0586-ad59-4168-82e5-d3725c1859d4] Job creato e messo in coda.
+[2026-06-15 17:02:12] [750f0586-ad59-4168-82e5-d3725c1859d4] Job avviato. Provider selezionato: gemini.
+[2026-06-15 17:02:12] [750f0586-ad59-4168-82e5-d3725c1859d4] Input ricevuto: 49 righe strutturate, 0 caratteri di testo manuale.
+[2026-06-15 17:02:12] [750f0586-ad59-4168-82e5-d3725c1859d4] Costruzione prompt in corso...
+[2026-06-15 17:02:12] [750f0586-ad59-4168-82e5-d3725c1859d4] Prompt pronto. Invio richiesta al provider gemini.
+[2026-06-15 17:03:06] [750f0586-ad59-4168-82e5-d3725c1859d4] Connessione a Google Gemini (modello: gemini-2.5-flash)...
+[2026-06-15 17:03:57] [750f0586-ad59-4168-82e5-d3725c1859d4] Errore durante la generazione: Connection error.
+[2026-06-23 14:35:02] [5b7886f8-1766-4957-9c76-dd5da63b20a1] Job creato e messo in coda.
+[2026-06-23 14:35:02] [5b7886f8-1766-4957-9c76-dd5da63b20a1] Job avviato. Provider selezionato: gemini.
+[2026-06-23 14:35:02] [5b7886f8-1766-4957-9c76-dd5da63b20a1] Input ricevuto: 52 righe strutturate, 0 caratteri di testo manuale.
+[2026-06-23 14:35:02] [5b7886f8-1766-4957-9c76-dd5da63b20a1] Costruzione prompt in corso...
+[2026-06-23 14:35:02] [5b7886f8-1766-4957-9c76-dd5da63b20a1] Prompt pronto. Invio richiesta al provider gemini.
+[2026-06-23 14:36:12] [5b7886f8-1766-4957-9c76-dd5da63b20a1] Connessione a Google Gemini (modello: gemini-2.5-flash)...
+[2026-06-23 14:37:21] [5b7886f8-1766-4957-9c76-dd5da63b20a1] Errore durante la generazione: Connection error.
+[2026-06-23 15:10:09] [f5f30f25-065e-475b-9d0e-756d3a22aa6a] Job creato e messo in coda.
+[2026-06-23 15:10:09] [f5f30f25-065e-475b-9d0e-756d3a22aa6a] Job avviato. Provider selezionato: gemini.
+[2026-06-23 15:10:09] [f5f30f25-065e-475b-9d0e-756d3a22aa6a] Input ricevuto: 52 righe strutturate, 0 caratteri di testo manuale.
+[2026-06-23 15:10:09] [f5f30f25-065e-475b-9d0e-756d3a22aa6a] Costruzione prompt in corso...
+[2026-06-23 15:10:09] [f5f30f25-065e-475b-9d0e-756d3a22aa6a] Prompt pronto. Invio richiesta al provider gemini.
+[2026-06-23 15:10:09] [f5f30f25-065e-475b-9d0e-756d3a22aa6a] Connessione a Google Gemini (modello: gemini-2.5-flash)...
+[2026-06-23 15:10:12] [f5f30f25-065e-475b-9d0e-756d3a22aa6a] Errore durante la generazione: Connection error.
+[2026-06-23 15:22:27] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Job creato e messo in coda.
+[2026-06-23 15:22:27] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Job avviato. Provider selezionato: ollama.
+[2026-06-23 15:22:27] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Input ricevuto: 52 righe strutturate, 0 caratteri di testo manuale.
+[2026-06-23 15:22:27] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Costruzione prompt in corso...
+[2026-06-23 15:22:27] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Prompt pronto. Invio richiesta al provider ollama.
+[2026-06-23 15:22:27] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama in esecuzione con modello 'llama3.2:3b', timeout 900s, max output token 900, dettaglio report 'compact'.
+[2026-06-23 15:22:27] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Nota: con modelli locali la fase più lenta può essere la lettura del prompt prima del primo token. Il criceto sta girando sulla ruota 🐹.
+[2026-06-23 15:22:27] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Prompt Ollama preparato in modalità 'compact'. Lunghezza prompt: 14843 caratteri.
+[2026-06-23 15:22:27] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Verifica Ollama completata lato provider. Invio prompt e attesa del primo token dal modello...
+[2026-06-23 15:22:43] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 15s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:22:58] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 30s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:23:13] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 45s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:23:28] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 60s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:23:43] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 75s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:23:58] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 90s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:24:14] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 105s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:24:29] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 121s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:24:44] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 136s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:24:59] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 151s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:25:14] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 166s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:25:29] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 181s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:25:45] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 196s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:26:00] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 212s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:26:15] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 227s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:26:30] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 241s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:26:45] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 257s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:27:00] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 272s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:27:16] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 288s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:27:31] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 302s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:27:46] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 318s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:28:01] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 333s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:28:16] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 348s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:28:31] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 363s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:28:46] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 378s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:29:01] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 393s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:29:16] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 408s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:29:31] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 423s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:29:46] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 438s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:30:01] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 453s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:30:16] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 468s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:30:31] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 483s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:30:46] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 498s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:31:01] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 513s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:31:16] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 528s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:31:31] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta ancora elaborando il prompt: attesa primo token da 543s. Il modello locale può impiegare diversi minuti nella fase di prompt evaluation.
+[2026-06-23 15:40:02] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama ha accettato la richiesta. Generazione streaming avviata...
+[2026-06-23 15:40:02] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 2.
+[2026-06-23 15:40:21] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 11.
+[2026-06-23 15:40:27] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 28.
+[2026-06-23 15:40:32] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 43.
+[2026-06-23 15:40:38] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 71.
+[2026-06-23 15:40:46] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 97.
+[2026-06-23 15:40:51] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 99.
+[2026-06-23 15:41:01] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 104.
+[2026-06-23 15:41:08] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 112.
+[2026-06-23 15:41:17] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 121.
+[2026-06-23 15:41:24] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 125.
+[2026-06-23 15:41:32] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 130.
+[2026-06-23 15:41:38] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 136.
+[2026-06-23 15:41:46] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 147.
+[2026-06-23 15:41:53] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 158.
+[2026-06-23 15:41:58] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 182.
+[2026-06-23 15:42:04] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 188.
+[2026-06-23 15:42:09] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 190.
+[2026-06-23 15:42:15] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 194.
+[2026-06-23 15:42:20] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 207.
+[2026-06-23 15:42:25] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 222.
+[2026-06-23 15:42:32] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 242.
+[2026-06-23 15:42:37] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 274.
+[2026-06-23 15:42:44] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 297.
+[2026-06-23 15:42:51] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 306.
+[2026-06-23 15:42:56] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 335.
+[2026-06-23 15:43:01] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 373.
+[2026-06-23 15:43:08] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 392.
+[2026-06-23 15:43:17] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 402.
+[2026-06-23 15:43:24] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 410.
+[2026-06-23 15:43:30] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 420.
+[2026-06-23 15:43:35] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 430.
+[2026-06-23 15:43:40] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 456.
+[2026-06-23 15:43:45] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 487.
+[2026-06-23 15:43:51] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 490.
+[2026-06-23 15:43:57] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 495.
+[2026-06-23 15:44:04] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 502.
+[2026-06-23 15:44:09] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 513.
+[2026-06-23 15:44:16] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 519.
+[2026-06-23 15:44:21] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 540.
+[2026-06-23 15:44:27] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 550.
+[2026-06-23 15:44:32] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 573.
+[2026-06-23 15:44:38] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 584.
+[2026-06-23 15:44:43] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 608.
+[2026-06-23 15:44:49] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 630.
+[2026-06-23 15:44:54] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 640.
+[2026-06-23 15:44:59] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 673.
+[2026-06-23 15:45:04] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 699.
+[2026-06-23 15:45:09] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 731.
+[2026-06-23 15:45:15] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 793.
+[2026-06-23 15:45:20] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 865.
+[2026-06-23 15:45:26] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 909.
+[2026-06-23 15:45:31] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 932.
+[2026-06-23 15:45:36] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 960.
+[2026-06-23 15:45:41] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 992.
+[2026-06-23 15:45:46] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1024.
+[2026-06-23 15:45:52] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1052.
+[2026-06-23 15:45:57] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1099.
+[2026-06-23 15:46:03] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1147.
+[2026-06-23 15:46:08] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1207.
+[2026-06-23 15:46:13] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1257.
+[2026-06-23 15:46:18] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1297.
+[2026-06-23 15:46:23] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1351.
+[2026-06-23 15:46:29] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1404.
+[2026-06-23 15:46:34] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1461.
+[2026-06-23 15:46:39] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1521.
+[2026-06-23 15:46:44] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1580.
+[2026-06-23 15:46:49] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1639.
+[2026-06-23 15:46:55] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1710.
+[2026-06-23 15:47:00] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1767.
+[2026-06-23 15:47:05] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1838.
+[2026-06-23 15:47:11] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1891.
+[2026-06-23 15:47:16] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 1960.
+[2026-06-23 15:47:21] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Ollama sta generando... caratteri ricevuti: 2016.
+[2026-06-23 15:47:25] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Generazione Ollama completata. Token valutati: 569.
+[2026-06-23 15:47:25] [f046a1ee-2bd2-448c-8cbb-43dda40fbc77] Report completato correttamente. Lunghezza report: 2058 caratteri.
+[2026-06-24 09:11:37] [3cc202d3-d2b1-49b0-8e0b-e174443af40f] Job creato e messo in coda.
+[2026-06-24 09:11:37] [3cc202d3-d2b1-49b0-8e0b-e174443af40f] Job avviato. Provider selezionato: gemini.
+[2026-06-24 09:11:37] [3cc202d3-d2b1-49b0-8e0b-e174443af40f] Input ricevuto: 52 righe strutturate, 0 caratteri di testo manuale.
+[2026-06-24 09:11:37] [3cc202d3-d2b1-49b0-8e0b-e174443af40f] Costruzione prompt in corso...
+[2026-06-24 09:11:37] [3cc202d3-d2b1-49b0-8e0b-e174443af40f] Prompt pronto. Invio richiesta al provider gemini.
+[2026-06-24 09:12:11] [3cc202d3-d2b1-49b0-8e0b-e174443af40f] Connessione a Google Gemini (modello: gemini-2.5-flash)...
+[2026-06-24 09:13:12] [3cc202d3-d2b1-49b0-8e0b-e174443af40f] Risposta ricevuta da Gemini.
+[2026-06-24 09:13:12] [3cc202d3-d2b1-49b0-8e0b-e174443af40f] Report completato correttamente. Lunghezza report: 20555 caratteri.

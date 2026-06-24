@@ -1,0 +1,29 @@
+{
+  "roles": [
+    "QA Analyst",
+    "QA Engineer",
+    "Senior QA Engineer",
+    "Test Lead",
+    "QA Lead",
+    "Test Manager",
+    "QA Manager",
+    "Senior Test Manager",
+    "Senior QA Manager"
+  ],
+  "seniority_levels": [
+    "Junior",
+    "Middle",
+    "Senior",
+    "Lead",
+    "Manager"
+  ],
+  "focus_areas": [
+    "Lead",
+    "Test Automation",
+    "API",
+    "FE/BE",
+    "FE",
+    "BE",
+    "QA"
+  ]
+}

@@ -18,7 +18,7 @@ FORCE_REINSTALL=false
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
-    mock|openai|ollama)
+    mock|openai|gemini|ollama)
       PROVIDER="$1"
       shift
       ;;
@@ -40,6 +40,7 @@ while [[ $# -gt 0 ]]; do
       echo "  ./start.sh"
       echo "  ./start.sh mock"
       echo "  ./start.sh openai"
+      echo "  ./start.sh gemini"
       echo "  ./start.sh ollama"
       echo "  ./start.sh ollama --install"
       echo "  ./start.sh ollama --reinstall"

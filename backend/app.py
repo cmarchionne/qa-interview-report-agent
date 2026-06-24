@@ -124,6 +124,8 @@ class GenerateReportRequest(BaseModel):
     raw_text: str | None = None
     ai_provider: str | None = "openai"
     openai_model: str | None = None
+    gemini_model: str | None = None
+    gemini_base_url: str | None = None
     ollama_model: str | None = None
     ollama_url: str | None = None
     ollama_timeout: int | None = None
@@ -294,10 +296,11 @@ async def parse_excel(file: UploadFile = File(...)) -> Dict[str, Any]:
 @app.get("/api/providers")
 def providers() -> Dict[str, Any]:
     return {
-        "providers": ["openai", "ollama", "mock"],
+        "providers": ["openai", "gemini", "ollama", "mock"],
         "defaults": {
             "ai_provider": os.getenv("AI_PROVIDER", "openai"),
             "openai_model": os.getenv("OPENAI_MODEL", "gpt-4.1-mini"),
+            "gemini_model": os.getenv("GEMINI_MODEL", "gemini-2.5-flash"),
             "ollama_model": os.getenv("OLLAMA_MODEL", "llama3.2:3b"),
             "ollama_url": os.getenv("OLLAMA_URL", "http://localhost:11434"),
             "ollama_timeout": os.getenv("OLLAMA_TIMEOUT", "900"),

@@ -14,12 +14,16 @@ function updateProviderFields() {
   document.querySelectorAll('.provider-openai').forEach((el) => {
     el.style.display = provider === 'openai' ? 'block' : 'none';
   });
+  document.querySelectorAll('.provider-gemini').forEach((el) => {
+    el.style.display = provider === 'gemini' ? 'block' : 'none';
+  });
   document.querySelectorAll('.provider-ollama').forEach((el) => {
     el.style.display = provider === 'ollama' ? 'block' : 'none';
   });
 
   const hints = {
     openai: 'Qualità migliore. Richiede OPENAI_API_KEY configurata prima dell’avvio della web app.',
+    gemini: 'Gratis (free tier Google AI Studio) e di alta qualità. Richiede GEMINI_API_KEY configurata prima dell’avvio. Ottieni una chiave su https://aistudio.google.com/apikey',
     ollama: 'Gratis e locale. Richiede Ollama avviato e modello installato. Usa Test Ollama per verificare server/modello e Warm-up per caricare il modello prima del report.',
     mock: 'Gratis, senza AI. Genera un report template-based utile per testare il flusso, ma meno intelligente.'
   };
@@ -33,12 +37,14 @@ async function loadProviderDefaults() {
     const defaults = data.defaults || {};
     if (defaults.ai_provider) $('aiProvider').value = defaults.ai_provider;
     $('openaiModel').value = defaults.openai_model || 'gpt-4.1-mini';
+    $('geminiModel').value = defaults.gemini_model || 'gemini-2.5-flash';
     $('ollamaModel').value = defaults.ollama_model || 'llama3.2:3b';
     $('ollamaUrl').value = defaults.ollama_url || 'http://localhost:11434';
     $('ollamaTimeout').value = defaults.ollama_timeout || '900';
     $('ollamaNumPredict').value = defaults.ollama_num_predict || '1600';
   } catch (_) {
     $('openaiModel').value = 'gpt-4.1-mini';
+    $('geminiModel').value = 'gemini-2.5-flash';
     $('ollamaModel').value = 'llama3.2:3b';
     $('ollamaUrl').value = 'http://localhost:11434';
     $('ollamaTimeout').value = '900';
@@ -234,6 +240,7 @@ $('generateBtn').addEventListener('click', async () => {
     raw_text: $('rawText').value,
     ai_provider: provider,
     openai_model: $('openaiModel').value,
+    gemini_model: $('geminiModel').value,
     ollama_model: $('ollamaModel').value,
     ollama_url: $('ollamaUrl').value,
     ollama_timeout: Number($('ollamaTimeout').value || 900),
@@ -246,7 +253,7 @@ $('generateBtn').addEventListener('click', async () => {
     return;
   }
 
-  const providerLabel = provider === 'openai' ? 'OpenAI' : provider === 'ollama' ? 'Ollama locale' : 'Mock';
+  const providerLabel = provider === 'openai' ? 'OpenAI' : provider === 'gemini' ? 'Google Gemini' : provider === 'ollama' ? 'Ollama locale' : 'Mock';
   setStatus('generateStatus', `Generazione report con ${providerLabel}...`);
   $('reportOutput').value = renderProgress(['Preparazione richiesta...'], 0, providerLabel);
   $('generateBtn').disabled = true;

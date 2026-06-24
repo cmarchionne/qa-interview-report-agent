@@ -1,12 +1,284 @@
-INFO:     Started server process [21161]
+INFO:     Started server process [26705]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('127.0.0.1', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [26733]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('127.0.0.1', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [26813]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('127.0.0.1', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Started server process [26845]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.
 INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
-INFO:     127.0.0.1:60342 - "GET / HTTP/1.1" 200 OK
-INFO:     127.0.0.1:60342 - "GET /api/providers HTTP/1.1" 200 OK
-INFO:     127.0.0.1:60358 - "GET /api/settings HTTP/1.1" 200 OK
-INFO:     127.0.0.1:60358 - "POST /api/ollama-test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54852 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54868 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54852 - "GET /api/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "POST /api/parse-excel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "POST /api/generate-report-job HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535732286 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535734305 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535736330 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535738349 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535740366 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535742383 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535744399 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535746433 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535748445 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535750462 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535752496 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535754512 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535756526 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535758555 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535760582 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535762604 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535764628 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535766646 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535768667 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535770692 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535772710 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535774731 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535776760 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535778776 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535780795 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535782809 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535784830 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535786841 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535788866 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535790877 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535792910 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535794931 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535796944 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535798960 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535800977 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535802996 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535805009 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535807026 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535809046 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535811060 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535813078 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535815095 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535817109 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535819135 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535821159 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535823174 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535825201 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535827225 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535829241 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535831264 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535833283 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535835311 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535837334 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56722 - "GET /api/report-status/750f0586-ad59-4168-82e5-d3725c1859d4?_=1781535839357 HTTP/1.1" 200 OK
 INFO:     Shutting down
 INFO:     Waiting for application shutdown.
 INFO:     Application shutdown complete.
-INFO:     Finished server process [21161]
+INFO:     Finished server process [26845]
+INFO:     Started server process [112058]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:40890 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40890 - "GET /static/style.css?v=2.9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40892 - "GET /static/app.js?v=2.9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40890 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40892 - "GET /api/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40892 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:35632 - "POST /api/parse-excel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "POST /api/generate-report-job HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218102324 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218104382 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218106438 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218108474 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218110523 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218112557 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218115468 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218119388 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218121637 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218124633 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218127626 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218130643 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218133670 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218136633 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218139635 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218142627 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218145628 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218148646 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218151632 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218154634 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218157636 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218160637 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218163632 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218166632 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218169633 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218172635 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218175635 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218178641 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218181642 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218184638 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218187683 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218190631 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218193644 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218196658 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218199635 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218202633 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218205636 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218208644 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218212533 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218215640 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218218632 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218221660 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218224632 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218227627 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218230640 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218233627 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218236628 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218239637 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37186 - "GET /api/report-status/5b7886f8-1766-4957-9c76-dd5da63b20a1?_=1782218242640 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42296 - "POST /api/generate-report-job HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42296 - "GET /api/report-status/f5f30f25-065e-475b-9d0e-756d3a22aa6a?_=1782220209483 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42296 - "GET /api/report-status/f5f30f25-065e-475b-9d0e-756d3a22aa6a?_=1782220211519 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42296 - "GET /api/report-status/f5f30f25-065e-475b-9d0e-756d3a22aa6a?_=1782220213548 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39300 - "POST /api/ollama-test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43154 - "POST /api/ollama-warmup HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "POST /api/generate-report-job HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220947722 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220949764 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220951871 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220953897 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220955909 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220957931 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220959965 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220962011 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220964128 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220966159 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220968184 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220970202 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220972235 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220974300 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220976319 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220978332 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220980348 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220982370 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220984404 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220986811 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220989937 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220991984 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220994017 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220997148 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782220999730 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782221002699 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782221005707 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39360 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782221010511 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48234 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782221291372 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48234 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782221296150 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48234 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782221299724 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222001048 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222006181 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222008274 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222010291 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222012327 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222014378 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222016410 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222018475 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222020512 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222022721 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222024787 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222027102 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222029268 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222031327 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222033453 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222036337 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222038423 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222040764 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59344 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222133359 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59344 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222136645 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59344 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222138910 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59344 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222141692 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59344 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222144692 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59344 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222147675 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51236 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222168301 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51236 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222171236 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51236 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222173445 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51236 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222176056 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55530 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222182037 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41084 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222213687 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58532 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222233109 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44072 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222243200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44072 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222245981 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44072 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222248227 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44072 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222250648 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44072 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222253610 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44072 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222257741 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44072 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782222261929 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34754 - "GET /api/report-status/f046a1ee-2bd2-448c-8cbb-43dda40fbc77?_=1782223907241 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [112058]
+INFO:     Started server process [169316]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [169316]
+INFO:     Started server process [170097]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60526 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60526 - "GET /static/style.css?v=2.9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60526 - "GET /static/app.js?v=2.9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60526 - "GET /api/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60512 - "GET /api/settings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "POST /api/parse-excel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "POST /api/generate-report-job HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285097607 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285099633 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285101660 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285103672 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285106401 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285109403 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285111504 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285113525 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285115542 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285117570 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285119591 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285121608 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285123629 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285125656 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285127672 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285129692 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285132406 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285135401 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285138406 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285141399 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285144399 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285147403 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285150404 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285153401 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285156402 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285159399 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285162403 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285165400 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285168404 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285170500 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285172563 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285174575 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285177404 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285180395 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285183404 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285186396 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285189405 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33382 - "GET /api/report-status/3cc202d3-d2b1-49b0-8e0b-e174443af40f?_=1782285192402 HTTP/1.1" 200 OK

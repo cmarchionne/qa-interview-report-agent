@@ -12,17 +12,19 @@ from collections import defaultdict
 from typing import Any, Dict, List
 
 
-SUPPORTED_PROVIDERS = {"openai", "ollama", "mock"}
+SUPPORTED_PROVIDERS = {"openai", "gemini", "ollama", "mock"}
 
 
 def generate_ai_report(payload: Dict[str, Any], prompt: Dict[str, str], progress_callback=None) -> str:
     """Route report generation to the selected provider."""
     provider = (payload.get("ai_provider") or os.getenv("AI_PROVIDER") or "openai").strip().lower()
     if provider not in SUPPORTED_PROVIDERS:
-        raise ValueError(f"Unsupported AI provider: {provider}. Allowed values: openai, ollama, mock.")
+        raise ValueError(f"Unsupported AI provider: {provider}. Allowed values: openai, gemini, ollama, mock.")
 
     if provider == "openai":
         return _generate_with_openai(payload, prompt, progress_callback)
+    if provider == "gemini":
+        return _generate_with_gemini(payload, prompt, progress_callback)
     if provider == "ollama":
         return _generate_with_ollama(payload, prompt, progress_callback)
     return _generate_mock_report(payload)
@@ -44,6 +46,54 @@ def _generate_with_openai(payload: Dict[str, Any], prompt: Dict[str, str], progr
     )
     return response.output_text
 
+
+def _generate_with_gemini(payload: Dict[str, Any], prompt: Dict[str, str], progress_callback=None) -> str:
+    """Generate a report using Google Gemini via the OpenAI-compatible endpoint."""
+    api_key = os.getenv("GEMINI_API_KEY")
+    if not api_key:
+        raise ValueError(
+            "GEMINI_API_KEY is not configured. Set the environment variable "
+            "(get a free key at https://aistudio.google.com/apikey) or use Ollama/Mock."
+        )
+
+    from openai import OpenAI
+    import httpx
+
+    base_url = (
+        payload.get("gemini_base_url")
+        or os.getenv("GEMINI_BASE_URL")
+        or "https://generativelanguage.googleapis.com/v1beta/openai/"
+    ).strip()
+    model = (payload.get("gemini_model") or os.getenv("GEMINI_MODEL") or "gemini-2.5-flash").strip()
+    temperature = float(payload.get("ai_temperature") or os.getenv("AI_TEMPERATURE") or "0.2")
+
+    if progress_callback:
+        progress_callback(f"Connessione a Google Gemini (modello: {model})...")
+
+    # Disabilita verifica SSL per WSL2 (certificati di sistema non sincronizzati)
+    client = OpenAI(
+        api_key=api_key,
+        base_url=base_url,
+        http_client=httpx.Client(verify=False)
+    )
+    
+    response = client.chat.completions.create(
+        model=model,
+        temperature=temperature,
+        max_tokens=4096,
+        messages=[
+            {"role": "system", "content": prompt["instructions"]},
+            {"role": "user", "content": prompt["input"]},
+        ],
+    )
+
+    if progress_callback:
+        progress_callback("Risposta ricevuta da Gemini.")
+
+    result = (response.choices[0].message.content or "").strip()
+    if not result:
+        raise RuntimeError("Gemini ha risposto ma non ha generato testo. Verifica modello e parametri.")
+    return result
 
 
 def _build_compact_ollama_prompt(prompt: Dict[str, str], payload: Dict[str, Any]) -> str:
